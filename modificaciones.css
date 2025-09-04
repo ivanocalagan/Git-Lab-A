@@ -1,0 +1,70 @@
+/* ====== Estilo General ====== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fa;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Contenedor principal */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px;
+    flex-wrap: wrap; /* Para que se acomode en pantallas pequeñas */
+}
+
+/* ====== Tarjeta de perfil ====== */
+.profile-card {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    width: 280px;
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.profile-card:hover {
+    transform: scale(1.05); /* Efecto al pasar el mouse */
+}
+
+/* Imagen de perfil */
+.profile-image {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 4px solid #4CAF50;
+}
+
+/* Nombre */
+.name {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* Rol y demás detalles */
+.role {
+    font-style: italic;
+    color: #555;
+    margin: 5px 0;
+}
+
+.course, .age {
+    margin: 5px 0;
+    color: #444;
+}
+
+/* ====== Footer ====== */
+.footer {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
