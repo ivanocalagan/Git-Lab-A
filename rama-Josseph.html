@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mini Pokédex</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="pokemon.css">
+</head>
+<body>
+  <header>
+    <div class="wrap hero">
+      <h1><span class="ball"></span> Mini Pokédex</h1>
+      <div class="search">
+        <input id="q" type="search" placeholder="Buscar por nombre…" />
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="grid" id="grid">
+
+      <!-- Gengar -->
+      <article class="card" data-name="gengar">
+        <div class="number">#094</div>
+        <h2 class="name">Gengar</h2>
+        <div class="imgbox">
+          <div class="halo"></div>
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png" alt="Gengar">
+        </div>
+        <div class="types">
+          <span class="type fantasma">Fantasma</span>
+          <span class="type veneno">Veneno</span>
+        </div>
+        <div class="footer">
+          <a class="btn" href="https://www.pokemon.com/es/pokedex/gengar" target="_blank">Ver más</a>
+          <span class="tag">“Se esconde en las sombras para acechar.”</span>
+        </div>
+      </article>
+
+      <!-- Totodile -->
+      <article class="card" data-name="totodile">
+        <div class="number">#158</div>
+        <h2 class="name">Totodile</h2>
+        <div class="imgbox">
+          <div class="halo"></div>
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png" alt="Totodile">
+        </div>
+        <div class="types">
+          <span class="type agua">Agua</span>
+        </div>
+        <div class="footer">
+          <a class="btn" href="https://www.pokemon.com/es/pokedex/totodile" target="_blank">Ver más</a>
+          <span class="tag">“Es pequeño, pero sus mordiscos son muy potentes.”</span>
+        </div>
+      </article>
+
+      <!-- Dragonite -->
+      <article class="card" data-name="dragonite">
+        <div class="number">#149</div>
+        <h2 class="name">Dragonite</h2>
+        <div class="imgbox">
+          <div class="halo"></div>
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png" alt="Dragonite">
+        </div>
+        <div class="types">
+          <span class="type dragon">Dragón</span>
+          <span class="type volador">Volador</span>
+        </div>
+        <div class="footer">
+          <a class="btn" href="https://www.pokemon.com/es/pokedex/dragonite" target="_blank">Ver más</a>
+          <span class="tag">“Puede volar por todo el mundo en solo 16 horas.”</span>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer>
+    Hecho con ❤️ para fans de Pokémon. Imágenes vía PokeAPI.
+  </footer>
+
+  <script>
+    const q = document.getElementById('q');
+    const cards = document.querySelectorAll('.card');
+    q.addEventListener('input', () => {
+      const term = q.value.trim().toLowerCase();
+      cards.forEach(c => {
+        const name = c.dataset.name;
+        c.style.display = name.includes(term) ? '' : 'none';
+      });
+    });
+  </script>
+</body>
+</html>
